@@ -12,7 +12,7 @@
 
 I build backends that hold up under real users and occasionally go one layer deeper — down to a kernel in C and Assembly. Most of what's here started as a problem I watched someone actually struggle with.
 
-**Right now:** building [market-mind](https://github.com/naim1405/market-mind), an AI copilot for Bangladeshi F-commerce sellers, and looking for backend / applied-AI engineering roles.
+**Right now:** looking for backend / applied-AI engineering roles. Latest build: [market-mind](https://github.com/naim1405/market-mind), an AI sales agent for Bangladeshi Facebook shops.
 
 ---
 
@@ -23,6 +23,11 @@ I build backends that hold up under real users and occasionally go one layer dee
 -->
 
 ## 🚀 Featured
+
+### [Market Mind](https://github.com/naim1405/market-mind) — AI sales agent for Facebook shops
+Answers customers on Messenger in English, Bangla or Banglish through an **LLM tool-calling loop over 8 database-backed tools**: catalog search, product photos, bargaining, quoting, ordering and tracking. Offers are decided server-side, so the **floor price never reaches the model**. Policy answers come from **hybrid RAG** (pgvector + full-text, reciprocal rank fusion) and the agent says so when nothing matches. Owners run the shop from Claude or any AI app through an **MCP server** (10 tools, 3 resources, 2 prompts, HTTP + stdio) with page-scoped tokens. Webhook → Redis worker → agent, Docker Compose, **247 pytest tests**, Next.js dashboard.
+
+`Python` `FastAPI` `PostgreSQL` `pgvector` `LangChain` `MCP` `Redis` `Docker`
 
 ### [neoRMS](https://github.com/naim1405/neoRMS-backend) — multi-tenant restaurant platform
 Backend for a 6-service platform, coordinated as a git-submodule monorepo: **13 modules over a 23-entity Prisma schema**. Tenant isolation is re-verified per request *and* at the **Socket.IO handshake** — where multi-tenant systems usually leak — with three role-scoped real-time namespaces and SSLCommerz checkout using server-verified IPN callbacks.
@@ -60,6 +65,7 @@ A 32-bit kernel built from nothing in C and Assembly: bootloader → protected m
 |---|---|
 | **Languages** | TypeScript · JavaScript · Python · C · C++ · x86 Assembly · SQL |
 | **Backend** | Node.js · Express · FastAPI · PostgreSQL · MongoDB · Redis · Socket.IO · Prisma |
+| **AI** | LLM tool calling · RAG · pgvector · LangChain · MCP · PyTorch |
 | **Frontend / Mobile** | React · React Native · Expo · Next.js · Tailwind CSS |
 | **Infra & tooling** | Docker · Linux · Git · GitHub Actions (CI/CD) · pytest · WebSockets · WebRTC · QEMU |
 
