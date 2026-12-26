@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/boot.svg" width="100%" alt="Terminal: nullOS boots (GDT, IDT, paging), then whoami prints Md Naimuzzaman, backend and applied-AI engineer, and ls projects lists market-mind, neoRMS, visionguard and nullOS." />
+
 # Md Naimuzzaman
 
 **Backend engineer** · BSc CSE @ RUET (2027) · Co-founder @ DeveloFirm
