@@ -24,7 +24,23 @@ I build backends that hold up under real users and occasionally go one layer dee
   that one URL is ~830 chars long. Don't "clean it up" to logo=linkedin — the icon vanishes.
 -->
 
-## 🚀 Featured
+## `$ ls ~/projects --featured`
+
+<table>
+<tr>
+<td><a href="https://github.com/naim1405/market-mind"><img src="assets/card-market-mind.svg" width="100%" alt="market-mind: AI sales agent for Facebook shops. Messenger replies in English, Bangla or Banglish; 8 database-backed tools; floor price never reaches the model; hybrid RAG; MCP server with 10 tools, 3 resources and 2 prompts." /></a></td>
+<td><a href="https://github.com/naim1405/neoRMS-backend"><img src="assets/card-neoRMS.svg" width="100%" alt="neoRMS: multi-tenant restaurant platform backend. 13 modules over a 23-entity Prisma schema, tenant checks per request and at the WebSocket handshake, role-scoped Socket.IO namespaces, SSLCommerz checkout." /></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/naim1405/visionguard"><img src="assets/card-visionguard.svg" width="100%" alt="VisionGuard: real-time shoplifting detection. WebRTC camera feeds to a live dashboard, client-side person detection, YOLO with an STG-NF pose-anomaly model. SOLVIO AI Hackathon 2025, 1st Runner-Up." /></a></td>
+<td><a href="https://github.com/naim1405/nullOS"><img src="assets/card-nullOS.svg" width="100%" alt="nullOS: 32-bit x86 kernel from scratch. Bootloader to protected mode, higher-half kernel, GDT, IDT, PIC remapping, IRQ-driven drivers, paging." /></a></td>
+</tr>
+</table>
+
+<sub>Each card opens its repo. Market Mind demo: <a href="https://drive.google.com/file/d/1SzMBW39MjXgP3Nb84mS5taAQ7rdbG57k/view?usp=sharing">video walkthrough</a>.</sub>
+
+<details>
+<summary><code>$ man featured</code>: the longer story behind each project</summary>
 
 ### [Market Mind](https://github.com/naim1405/market-mind) — AI sales agent for Facebook shops
 Answers customers on Messenger in English, Bangla or Banglish through an **LLM tool-calling loop over 8 database-backed tools**: catalog search, product photos, bargaining, quoting, ordering and tracking. Offers are decided server-side, so the **floor price never reaches the model**. Policy answers come from **hybrid RAG** (pgvector + full-text, reciprocal rank fusion) and the agent says so when nothing matches. Owners run the shop from Claude or any AI app through an **MCP server** (10 tools, 3 resources, 2 prompts, HTTP + stdio) with page-scoped tokens. Webhook → Redis worker → agent, Docker Compose, **247 pytest tests**, Next.js dashboard.
@@ -46,9 +62,11 @@ A 32-bit kernel built from nothing in C and Assembly: bootloader → protected m
 
 `C` `x86 Assembly` `QEMU` `Makefile`
 
+</details>
+
 ---
 
-## 🧰 More projects
+## `$ ls ~/projects --more`
 
 | Project | What it is |
 |---|---|
@@ -61,7 +79,7 @@ A 32-bit kernel built from nothing in C and Assembly: bootloader → protected m
 
 ---
 
-## 🛠️ Stack
+## `$ cat stack.txt`
 
 | | |
 |---|---|
@@ -73,15 +91,17 @@ A 32-bit kernel built from nothing in C and Assembly: bootloader → protected m
 
 ---
 
-## 🏆 Recognition
+## `$ cat achievements.log`
 
-- **ITEE Fundamental IT Engineer (FE)** — ranked **1st in Bangladesh**, ITPEC, Oct 2024
-- **SOLVIO AI Hackathon 2025** — 1st Runner-Up (20 finalist teams), Sheba Platform Ltd
-- **University Innovation Hub Program** — 1st Place, RUET; pre-seed funding for Bebsapati
+```console
+[2024-10]  ITEE Fundamental IT Engineer (FE) ... ranked 1st in Bangladesh (ITPEC)
+[2025-12]  SOLVIO AI Hackathon 2025 ........... 1st Runner-Up of 20 finalist teams
+[2024]     RUET University Innovation Hub ..... 1st place, pre-seed funding for Bebsapati
+```
 
 ---
 
-## 💼 Currently
+## `$ cat now.txt`
 
 Co-founder at **DeveloFirm**, where we built **Bebsapati**, a multi-tenant SaaS for SMEs — **900+ owner accounts registered** through paid campaigns, with an active panel of users driving weekly feedback and iteration.
 
