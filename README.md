@@ -73,7 +73,7 @@ A 32-bit kernel built from nothing in C and Assembly: bootloader → protected m
 
 ## 🏆 Recognition
 
-- **ITEE Fundamental IT Engineer (FE)** — ranked **1st in Bangladesh**, ITPEC, Aug 2024
+- **ITEE Fundamental IT Engineer (FE)** — ranked **1st in Bangladesh**, ITPEC, Oct 2024
 - **SOLVIO AI Hackathon 2025** — 1st Runner-Up (20 finalist teams), Sheba Platform Ltd
 - **University Innovation Hub Program** — 1st Place, RUET; pre-seed funding for Bebsapati
 
